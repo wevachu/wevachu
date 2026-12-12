@@ -1,4 +1,4 @@
-### Hi, I'm Jojo Chu 👋
+### 你好，我是 Jojo Chu 👋
 
 做了很多年 PHP 开发，现在更爱用 Python 折腾硬件和测量仪器。
 
@@ -21,3 +21,7 @@
 **联系**
 
 🌐 [wevachu.com](https://wevachu.com) · ✉️ [1107672@qq.com](mailto:1107672@qq.com)
+
+---
+
+<sub>Hi, I'm Jojo Chu — a long-time PHP developer, now building Python tools for electronics and measurement.</sub>
