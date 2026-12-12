@@ -1,6 +1,6 @@
 ### Hi, I'm Jojo Chu 👋
 
-电子 / 嵌入式爱好者，喜欢用 Python 写点实用的小工具。
+做了很多年 PHP 开发，现在更爱用 Python 折腾硬件和测量仪器。
 
 ---
 
@@ -14,7 +14,7 @@
 
 **技术栈**
 
-`Python` `tkinter` `pyserial` `openpyxl` `Windows` `电子测量`
+`PHP` `Python` `tkinter` `pyserial` `openpyxl` `Windows` `电子测量`
 
 ---
 
