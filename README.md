@@ -1,27 +1,27 @@
-### 你好，我是 Jojo Chu 👋
+# wevachu
 
-做了很多年 PHP 开发，现在更爱用 Python 折腾硬件和测量仪器。
+专注于网站与服务器安全审查、漏洞研究，以及网站开发与服务器部署加固。
 
----
+## 专注领域
 
-**在做的项目**
+- **网站与服务器安全审查**：梳理攻击面，检查配置、权限、身份认证与常见 Web 漏洞风险，并给出可落地的修复建议。
+- **漏洞研究**：在授权范围内验证问题的影响与成因，注重证据、复现条件和修复闭环。
+- **网站开发**：网站建设、定制 CMS 与小程序开发，重视可维护性、性能与安全基线。
+- **服务器部署加固**：服务部署、访问控制、更新与备份策略、日志与监控等基础加固。
+- **代码审查**：围绕输入校验、权限边界、数据处理和依赖风险审查关键代码。
 
-- 🔌 **[U1270 万用表上位机](https://github.com/wevachu/u1270-multimeter-monitor)**
-  Agilent / Keysight U1270 系列手持万用表的数据采集工具
-  自动识别档位 · ISO 3864 安全配色 · CSV / Excel 记录 · MIT 开源
+## 技术栈
 
----
+`PHP` `Laravel` `CMS` `小程序` `服务器部署` `安全加固` `代码审查`
 
-**技术栈**
+## 工作方式
 
-`PHP` `Python` `tkinter` `pyserial` `openpyxl` `Windows` `电子测量`
+- 仅在获得明确授权的范围内进行安全测试。
+- 遵循负责任披露原则：先向相关方私下报告，给予合理的修复时间，不公开未修复问题的利用细节。
+- 结论以可验证的证据为准，不夸大影响，不罗列未经证实的成果。
 
----
+## 联系
 
-**联系**
+请通过 GitHub 与我联系。
 
-🌐 [wevachu.com](https://wevachu.com) · ✉️ [1107672@qq.com](mailto:1107672@qq.com)
-
----
-
-<sub>Hi, I'm Jojo Chu — a long-time PHP developer, now building Python tools for electronics and measurement.</sub>
+— wevachu
