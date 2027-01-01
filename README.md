@@ -2,11 +2,14 @@
 
 # wevachu
 
-### 网站开发 · 服务器部署加固 · 安全审查
+### 网站开发 · 服务器加固 · 安全审查
 ### Website Development · Server Hardening · Security Review
 
 专注于网站与服务器安全审查、漏洞研究，以及网站开发与服务器部署加固。
 Focused on website and server security review, vulnerability research, website development, and server deployment and hardening.
+
+20 年 Web 经验，熟悉网络爬虫与数据采集；诚实做事，没做过亏心事，不做见不得人的生意，诚实可靠。
+20 years of web experience, with experience in web crawling and data collection. Honest work only — no shady business; honest and trustworthy.
 
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
@@ -51,9 +54,9 @@ Focused on website and server security review, vulnerability research, website d
 
 <div align="center">
 
-![wevachu 的 GitHub 统计](https://github-readme-stats.vercel.app/api?username=wevachu&show_icons=true&theme=default)
+![GitHub Streak](https://streak-stats.demolab.com/?user=wevachu)
 
-![wevachu 最常用语言](https://github-readme-stats.vercel.app/api/top-langs/?username=wevachu&layout=compact&theme=default)
+![GitHub Followers](https://img.shields.io/github/followers/wevachu?style=for-the-badge&logo=github)
 
 </div>
 
