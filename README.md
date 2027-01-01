@@ -62,10 +62,15 @@ Focused on website and server security review, vulnerability research, website d
 
 ## 🐍 贡献图 / Contribution Snake
 
-<!-- 占位说明 / Placeholder: 配置 GitHub Action 生成 contribution snake 后，在此处引用生成的 SVG（例如 output 分支中的 github-contribution-grid-snake.svg）。 -->
+<div align="center">
 
-> 占位说明：待配置 GitHub Action 生成 contribution snake 后，在此展示贡献蛇动画。
-> Placeholder: the contribution snake animation will be shown here once a GitHub Action is configured to generate it.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wevachu/wevachu/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/wevachu/wevachu/output/github-contribution-grid-snake.svg">
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/wevachu/wevachu/output/github-contribution-grid-snake.svg">
+</picture>
+
+</div>
 
 ## 📬 联系 / Contact
 
